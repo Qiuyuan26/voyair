@@ -1,5 +1,5 @@
 
-# ✈️ VoyaFly
+# ✈️ VoyAir
 
 ### Your Smarter Way to Explore the Skies.
 
